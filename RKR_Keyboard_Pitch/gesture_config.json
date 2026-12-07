@@ -1,0 +1,55 @@
+{
+  "gesture_config_version": 1,
+  "motor_signs": [
+    -1,
+    1,
+    -1
+  ],
+  "steps_per_revolution": [
+    800,
+    800,
+    1400
+  ],
+  "limits": [
+    [
+      -10060,
+      10560
+    ],
+    [
+      -10060,
+      10600
+    ],
+    [
+      -500,
+      500
+    ]
+  ],
+  "pitch_only": false,
+  "pitch_speed": 500,
+  "pitch_ratio": 5.0,
+  "pitch_sign": 1,
+  "hand_distance_m": 0.5,
+  "height_mark_m": 0.1,
+  "height_mark_min_px": 12,
+  "pitch_deadband_deg": 0.6,
+  "pitch_filter_gain": 0.3,
+  "pitch_overshoot_pulses": 2,
+  "jog_speed": 1000,
+  "A": 1.0,
+  "segment_ms": 100,
+  "fist_start_deg": 35.0,
+  "fist_full_deg": 88.0,
+  "fist_exponent": 1.6,
+  "face_threshold": 0.48,
+  "flip_window_ms": 1000,
+  "face_dwell_ms": 65,
+  "reopen_hold_ms": 100,
+  "tracking_timeout_ms": 500,
+  "calibration_speed": 40,
+  "calibration_segment_steps": 5,
+  "calibration_travel": 200,
+  "camera_index": 0,
+  "detection_confidence": 0.6,
+  "presence_confidence": 0.65,
+  "tracking_confidence": 0.6
+}
